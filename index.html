@@ -7,9 +7,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --green: #00e676; --green-dark: #00c853; --bg: #0a0e0a; --surface: #111811;
-    --card: #172017; --border: #2a3a2a; --text: #e8f5e9; --muted: #6b8f6b;
-    --red: #ff5252; --yellow: #ffd740;
+    --green: #ffffff;       /* Colore accento principale (Bianco per bottoni, tab attive, punteggi) */
+    --green-dark: #e0e0e0;  /* Variante accento (Grigio chiaro per stati hover/attivi) */
+    --bg: #000000;          /* Sfondo generale (Nero puro) */
+    --surface: #121212;     /* Sfondi intermedi (Grigio scurissimo per liste/navigazione) */
+    --card: #1e1e1e;        /* Sfondo schede partite e tabelle (Grigio scuro) */
+    --border: #333333;      /* Linee di divisione e bordi (Grigio medio) */
+    --text: #ffffff;        /* Testo principale (Bianco puro) */
+    --muted: #aaaaaa;       /* Testi secondari e orari (Grigio tenue) */
+    --red: #ff5252;         /* Manteniamo Rosso per Badge LIVE (funzionale) */
+    --yellow: #ffd740;      /* Manteniamo Giallo per NOTE e Fasi Finali (funzionale) */
   }
   * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); min-height: 100dvh; max-width: 480px; margin: 0 auto; overflow-x: hidden; }
@@ -94,7 +101,7 @@
 
 <div class="header">
   <div class="header-spacer"></div>
-  <img src="https://i.postimg.cc/G2P6yLHY/Logo-torneo-Gragola-2026.png" alt="Logo Torneo" class="header-logo">
+  <img src="https://x02.me/i/9QF8Q.png" alt="Logo Torneo" class="header-logo">
   <div class="auth-btn" id="lockBtn" onclick="toggleAuth()">🔒</div>
 </div>
 
